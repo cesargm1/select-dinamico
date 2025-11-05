@@ -15,17 +15,17 @@
 					<legend>Datos del cliente</legend>
 					<label
 						>Nombre y apellidos
-						<input placeholder="Nombre Apellido Apellido" /><span
+						<input name="nombre-apellidos" placeholder="Nombre Apellido Apellido" /><span
 							class="error-text"
 						></span
 					></label>
 					<label
-						>DNI <input placeholder="00000000-A" /><span
+						>DNI <input name="dni" placeholder="00000000-A" /><span
 							class="error-text"
 						></span
 					></label>
 					<label
-						>Teléfono: <input placeholder="000-00-00-00" /><span
+						>Teléfono: <input name="telefono" placeholder="000-00-00-00" /><span
 							class="error-text"
 						></span
 					></label>
@@ -40,15 +40,21 @@
 						<legend>Dirección</legend>
 						<label
 							>Comunidad autónoma
-							<select id="comunidades"></select
+							<select id="comunidades">
+								<option>seleciona una comunidad</option>	
+							</select
 						></label>
 						<label
 							>Provincia
-							<select id="provincias"></select
+							<select id="provincias">
+								<option>seleciona una provincia</option>
+							</select
 						></label>
 						<label
 							>Municipio
-							<select id="municipios"></select
+							<select id="municipios">
+								<option>seleciona un Municipio</option>
+							</select
 						></label>
 						<label
 							>Dirección <input placeholder="Av. Paseo de la Castellana 123"
@@ -59,17 +65,17 @@
 				<fieldset name="account">
 					<legend>Datos de la cuenta</legend>
 					<label
-						>Nombre de usuario <input placeholder="nombre-usuario" /><span
+						>Nombre de usuario <input name="nombre-usuario" placeholder="nombre-usuario" /><span
 							class="error-text"
 						></span
 					></label>
 					<label
-						>Email <input placeholder="example@mail.com" /><span
+						>Email <input name="email" placeholder="example@mail.com" /><span
 							class="error-text"
 						></span
 					></label>
 					<label
-						>Repetir email <input placeholder="example@mail.com" /><span
+						>Repetir email <input name="repetir-email" placeholder="example@mail.com" /><span
 							class="error-text"
 						></span
 					></label>

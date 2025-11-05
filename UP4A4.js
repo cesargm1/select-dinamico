@@ -23,11 +23,43 @@ const getCode = () => {
   const codigoSeleccionado = comunidadesSelect.value;
   const comunidad = comunidades.find(c => c.codigo === codigoSeleccionado);
    resultado.innerText = `Seleccionaste ${comunidad.codigo}`;
+   return comunidad.codigo;
 };
 
 const fillProvincias = () => {
-    
+    const codigoComunidad = getCode();
+    const provinciasFiltradas = provincias.filter(p => p.comunidad === codigoComunidad);
+    provinciasSelect.innerHTML = "";
+    provinciasFiltradas.forEach((element) => {
+    const option = document.createElement("option")
+    option.textContent = element.nombre
+    option.value = element.codigo;
+    provinciasSelect.appendChild(option)
+  })
 } 
 
- comunidadesSelect.addEventListener("change", getCode)
+const getCodeProvincias = () => {
+  const codigoSeleccionado = provinciasSelect.value;
+  const provincia = provincias.find(c => c.codigo === codigoSeleccionado);
+   resultado.innerText = `Seleccionaste ${provincia.codigo}`;
+   return provincia.codigo;
+}
+
+
+const filLMunicipio = () => {
+  const codigoProvincia = getCodeProvincias();
+  const municipiosFiltrados = municipios.filter(mu => mu.provincia  === codigoProvincia);
+  municipiosSelect.innerHTML = "";
+  municipiosFiltrados.forEach((element) => {
+  const option = document.createElement("option")
+  option.textContent = element.nombre
+  option.value = element.codigo;
+  municipiosSelect.appendChild(option)
+})
+}
+
 fillComunidades()
+comunidadesSelect.addEventListener("change", getCode)
+provinciasSelect.addEventListener("change", getCodeProvincias)
+comunidadesSelect.addEventListener("change", fillProvincias)
+provinciasSelect.addEventListener("change", filLMunicipio);
