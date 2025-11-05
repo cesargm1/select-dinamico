@@ -30,9 +30,9 @@
 						></span
 					></label>
 					<span>
-						Género <label><input type="radio" /> Masculino</label>
+						Género <label><input type="radio" value="Masculino" name="genero" /> Masculino</label>
 						<label
-							><input type="radio" /> Femenino <span class="error-text"></span
+							><input type="radio" value="Femenino" name="genero" /> Femenino <span class="error-text"></span
 						></label>
 					</span>
 
@@ -70,12 +70,12 @@
 						></span
 					></label>
 					<label
-						>Email <input name="email" placeholder="example@mail.com" /><span
+						>Email <input name="email" required placeholder="example@mail.com" /><span
 							class="error-text"
 						></span
 					></label>
 					<label
-						>Repetir email <input name="repetir-email" placeholder="example@mail.com" /><span
+						>Repetir email <input name="repetir-email" required placeholder="example@mail.com" /><span
 							class="error-text"
 						></span
 					></label>
@@ -91,13 +91,13 @@
 						<span class="error-text"></span>
 					</fieldset>
 					<label
-						><input type="checkbox" /> Acepto los términos del servicio.<span
+						><input type="checkbox" required /> Acepto los términos del servicio.<span
 							class="error-text"
 						></span
 					></label>
 				</fieldset>
-				<input value="Registrar" />
-				<input value="Reiniciar" />
+				<input type="submit" value="Registrar" />
+				<input type="reset" value="Reiniciar" />
 			</form>
 			<table id="users-list">
 				<thead>
